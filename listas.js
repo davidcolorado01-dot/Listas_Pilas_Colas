@@ -19,3 +19,10 @@ for(let i= 0; i < lista2.length; i++){
 lista2.forEach(elemento => {
 console.log(elemento);
 });
+
+let compras = ["Huevo", "Arroz", "Sal"];
+
+compras.push("Tomate");
+console.log(compras);
+compras.pop("arroz");
+console.log(compras.length);
